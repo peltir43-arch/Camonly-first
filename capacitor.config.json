@@ -1,0 +1,7 @@
+{
+  "appId": "com.camonly.app",
+  "appName": "CamOnly",
+  "webDir": "www",
+  "backgroundColor": "#05070d",
+  "server": { "androidScheme": "https" }
+}
